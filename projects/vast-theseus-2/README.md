@@ -20,7 +20,6 @@ These are the academy's approved proposals, written by its mission teams. They a
 | No team named on the document | [Science Traceability Matrix Proposal](mission-proposals/science-traceability-matrix-proposal.md) | [PDF](mission-proposals/pdf/science-traceability-matrix-proposal.pdf) |
 | No team named on the document | [Initiative Statement Proposal](mission-proposals/initiative-statement-proposal.md) | [PDF](mission-proposals/pdf/initiative-statement-proposal.pdf) |
 | No team named on the document | [Mission Name Proposal](mission-proposals/mission-name-proposal.md) | [PDF](mission-proposals/pdf/mission-name-proposal.pdf) |
-| No team named on the document | [Mission Patch Design Proposal](mission-proposals/mission-patch-design-proposal.md) | [PDF](mission-proposals/pdf/mission-patch-design-proposal.pdf) |
 
 
 [Back to project summary](../03-vast-theseus-2.md) · [Back to portfolio](../../README.md)
