@@ -8,7 +8,7 @@ Embedded Systems @ Purdue · Sept 2026 to present · Flight subteam
 - **Power:** 4S1P pack of tabless 21700 Li-ion cells (Reliance RS50), chosen over LiPo for higher energy density and a safer failure mode in a crash, at the cost of lower peak current. Only a few cell models were viable once supply-chain-risk and out-of-stock parts were ruled out.
 - **Propulsion:** Tekko32 50A 4-in-1 ESC, EMAX ECO II 2207 motors, DeepSpace Seeker5 XL 5-inch frame.
 - **My work:** selected the flight controller, ESC, motors and radio link; assembled the battery pack with copper-nickel busbars, insulation and inline protection; worked on sensor-to-flight-controller integration.
-- **Status:** frame, motors, flight controller, sensors and cells received by Nov 2026; ArduPilot bring-up in progress.
+- **Status:** frame, motors, flight controller, sensors and cells received by Nov 2026; ArduPilot bring-up in progress; sensors flashed.
 
 **Current sensor layout**
 
