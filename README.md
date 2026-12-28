@@ -8,7 +8,7 @@ Electrical and Computer Engineering, Purdue University, Class of 2030. Focus: em
 2. [MACRO: autonomous Mars cargo rover](projects/02-macro-rover.md): ENGR 16100 · Fall 2026 · Worked on all subsystems in a team of four
 3. [Theseus 2 Mars mission, VAST at NASA Langley](projects/03-vast-theseus-2.md): Oct 2024 to July 2025 · Deputy Systems Manager
 4. [Engineering intern, Applied Impact Robotics](projects/04-applied-impact-robotics.md): Sterling, VA · June to August 2025
-5. [Autonomous maze robot](projects/05-maze-robot.md): STEP seminar · June 2025
+5. [Autonomous maze robot](projects/05-maze-robot.md): STEP (Purdue) seminar · June 2025
 
 ## Skills
 
