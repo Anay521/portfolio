@@ -13,7 +13,7 @@ Electrical and Computer Engineering, Purdue University, Class of 2030. Focus: em
 ## Skills
 
 - **Languages:** C, C++, Python, MATLAB, Java
-- **Embedded:** ESP32-S3, Raspberry Pi, ToF and IR sensors, LiDAR, sensor drivers, ArduPilot, MAVLink, circuit prototyping, soldering, PCB design (learning)
+- **Embedded:** ESP32-S3, Raspberry Pi, ToF, ultrasonic and IR sensors, sensor drivers, ArduPilot, MAVLink, circuit prototyping, soldering, PCB design (learning)
 - **Mechanical:** AutoCAD, Fusion 360 (Autodesk certified), Onshape, manufacturing
 - **Tools:** Git
 
