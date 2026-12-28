@@ -1,0 +1,12 @@
+# Tether: autonomous drone with 360° obstacle detection
+
+Embedded Systems @ Purdue · Sept 2026 to present · Flight subteam
+
+- **Architecture:** ESP32-S3 sensor hub fuses six VL53L5CX 8×8 time-of-flight arrays (corners and sides) and a forward TF-Luna LiDAR, and sends obstacle data over MAVLink to a Lumenier LUX F765 flight controller.
+- **Flight software:** ArduPilot runs entirely on the flight controller, so the drone stays flyable if the sensor-hub code fails.
+- **Sensing:** the forward LiDAR's 2° beam handles long-range braking; the wide-field ToF arrays cover the sides.
+- **Power and propulsion:** 4S 21700 Li-ion pack (Reliance RS50 cells), Tekko32 50A 4-in-1 ESC, EMAX ECO II 2207 motors, DeepSpace Seeker5 XL 5-inch frame.
+- **My work:** selected the flight controller, ESC, motors and radio link; assembled the battery pack with copper-nickel busbars, insulation and inline protection; worked on sensor-to-flight-controller integration.
+- **Status:** parts ordered Nov 2026; ArduPilot bring-up in progress.
+
+[Back to portfolio](../README.md)
