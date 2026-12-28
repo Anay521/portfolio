@@ -22,9 +22,5 @@ These are the academy's approved proposals, written by its mission teams. They a
 | No team named on the document | [Mission Name Proposal](mission-proposals/mission-name-proposal.md) | [PDF](mission-proposals/pdf/mission-name-proposal.pdf) |
 | No team named on the document | [Mission Patch Design Proposal](mission-proposals/mission-patch-design-proposal.md) | [PDF](mission-proposals/pdf/mission-patch-design-proposal.pdf) |
 
-## My writing
-
-- [Lunar Base](writing/lunar-base.md): mission concept paper for a base at Shackleton Crater (January to February 2025)
-- [Essay excerpts](writing/essay-excerpts.md): passages about VAST and NASA Langley from my college application essays
 
 [Back to project summary](../03-vast-theseus-2.md) · [Back to portfolio](../../README.md)
