@@ -15,11 +15,10 @@ These are the academy's approved proposals, written by its mission teams. They a
 | Human Factors | [Power Systems on Surface Proposal](mission-proposals/power-systems-on-surface-proposal.md) | [PDF](mission-proposals/pdf/power-systems-on-surface-proposal.pdf) |
 | Mission Transit | [Transit Vehicle Design Proposal](mission-proposals/transit-vehicle-design-proposal.md) | [PDF](mission-proposals/pdf/transit-vehicle-design-proposal.pdf) |
 | Mission Integration | [Crew Selection Proposal](mission-proposals/crew-selection-proposal.md) | [PDF](mission-proposals/pdf/crew-selection-proposal.pdf) |
-| Mission Integration | [International and Commercial Cooperation](mission-proposals/international-and-commercial-cooperation.md) | [PDF](mission-proposals/pdf/international-and-commercial-cooperation.pdf) |
-| Mission Integration | [Mission Statement Proposal](mission-proposals/mission-statement-proposal.md) | [PDF](mission-proposals/pdf/mission-statement-proposal.pdf) |
+| Mission Integration | [International and Commercial Cooperation](mission-proposals/international-and-commercial-cooperation.md) | [PDF](mission-proposals/pdf/international-and-commercial-cooperation.pdf) 
 | Science and Surface Operations | [Science Traceability Matrix Proposal](mission-proposals/science-traceability-matrix-proposal.md) | [PDF](mission-proposals/pdf/science-traceability-matrix-proposal.pdf) |
 | Science and Surface Operations | [Initiative Statement Proposal](mission-proposals/initiative-statement-proposal.md) | [PDF](mission-proposals/pdf/initiative-statement-proposal.pdf) |
-|
+
 
 
 [Back to project summary](../03-vast-theseus-2.md) · [Back to portfolio](../../README.md)
